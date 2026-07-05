@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>About Us | Ibn Ghala Trading (IGT)</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=JetBrains+Mono:wght@400&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed": "#ffdcc6",
+                    "on-error-container": "#93000a",
+                    "on-surface-variant": "#44474e",
+                    "on-error": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "background": "#faf8ff",
+                    "secondary-fixed-dim": "#ffb786",
+                    "tertiary-container": "#30373d",
+                    "inverse-on-surface": "#eef0ff",
+                    "on-primary-fixed-variant": "#2e476f",
+                    "surface-container-high": "#e2e7ff",
+                    "on-surface": "#131b2e",
+                    "surface-dim": "#d2d9f4",
+                    "primary-fixed": "#d6e3ff",
+                    "surface-container-highest": "#dae2fd",
+                    "primary": "#002046",
+                    "on-secondary-container": "#642f00",
+                    "error-container": "#ffdad6",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed": "#311300",
+                    "surface-tint": "#465f88",
+                    "outline": "#74777f",
+                    "tertiary-fixed-dim": "#c1c7cf",
+                    "surface-container-low": "#f2f3ff",
+                    "tertiary": "#1b2227",
+                    "error": "#ba1a1a",
+                    "inverse-surface": "#283044",
+                    "on-primary-container": "#87a0cd",
+                    "outline-variant": "#c4c6cf",
+                    "surface": "#faf8ff",
+                    "primary-fixed-dim": "#aec7f7",
+                    "secondary-container": "#ff8928",
+                    "surface-container": "#eaedff",
+                    "on-tertiary": "#ffffff",
+                    "secondary": "#964900",
+                    "on-tertiary-fixed": "#161c22",
+                    "on-secondary-fixed-variant": "#723600",
+                    "on-background": "#131b2e",
+                    "inverse-primary": "#aec7f7",
+                    "on-tertiary-fixed-variant": "#41474e",
+                    "on-tertiary-container": "#99a0a7",
+                    "on-primary-fixed": "#001b3d",
+                    "tertiary-fixed": "#dde3eb",
+                    "primary-container": "#1b365d",
+                    "surface-variant": "#dae2fd",
+                    "surface-bright": "#faf8ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-desktop": "64px",
+                    "stack-sm": "8px",
+                    "stack-lg": "32px",
+                    "stack-md": "16px",
+                    "section-gap": "80px",
+                    "gutter": "24px",
+                    "unit": "8px",
+                    "margin-mobile": "20px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "label-caps": ["Inter"],
+                    "technical-mono": ["JetBrains Mono"],
+                    "headline-lg": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "display": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-lg-mobile": ["Inter"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "technical-mono": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "display": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+    <link rel="stylesheet" href="/src/css/style.css" />
+    <script type="module" src="/src/js/main.js"></script>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+    <!-- TopNavBar -->
+    <header class="glass-header fixed top-0 w-full z-50 h-20 transition-all duration-300" id="main-header">
+        <nav class="flex justify-between items-center px-margin-mobile md:px-margin-desktop h-full w-full max-w-container-max mx-auto">
+            <a href="index.html" class="flex items-center gap-2">
+                <img src="/logobg.JPG" alt="Ibn Ghala Trading (IGT)" class="h-10 md:h-12 w-auto object-contain rounded-md" />
+            </a>
+            <div class="hidden md:flex items-center gap-stack-lg">
+                <a class="text-on-surface-variant font-body-md hover:text-primary transition-colors duration-200" href="index.html">Home</a>
+                <a class="text-on-surface-variant font-body-md hover:text-primary transition-colors duration-200" href="services.html">Services</a>
+                <a class="text-secondary font-bold border-b-2 border-secondary pb-1 font-body-md" href="about.html">About Us</a>
+                <a href="contact.html" class="ml-4">
+                    <button class="bg-primary text-on-primary px-stack-md py-2 font-label-caps uppercase tracking-wider hover:bg-primary-container transition-all duration-200 active:scale-95">
+                        Contact Us
+                    </button>
+                </a>
+            </div>
+            <!-- Mobile Toggle -->
+            <div class="md:hidden">
+                <span id="mobile-menu-toggle" class="material-symbols-outlined text-primary cursor-pointer text-[32px]">menu</span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu Drawer -->
+    <div id="mobile-menu" class="fixed inset-0 z-50 bg-primary/40 backdrop-blur-sm transform translate-x-full transition-transform duration-300 md:hidden flex justify-end">
+        <div class="w-64 bg-surface h-full p-6 shadow-xl flex flex-col gap-6 relative border-l border-outline-variant">
+            <!-- Close Button -->
+            <button id="mobile-menu-close" class="absolute top-6 right-6 text-on-surface hover:text-primary">
+                <span class="material-symbols-outlined text-[28px]">close</span>
+            </button>
+            <div class="mb-4 mt-8">
+                <img src="/logobg.JPG" alt="Ibn Ghala Trading" class="h-10 w-auto object-contain rounded-md" />
+            </div>
+            <a class="text-on-surface hover:text-secondary border-b border-outline-variant pb-2 transition-colors" href="index.html">Home</a>
+            <a class="text-on-surface hover:text-secondary border-b border-outline-variant pb-2 transition-colors" href="services.html">Services</a>
+            <a class="text-secondary font-bold border-b border-outline-variant pb-2" href="about.html">About Us</a>
+            <a class="text-on-surface hover:text-secondary border-b border-outline-variant pb-2 transition-colors font-bold text-secondary" href="contact.html">Contact Us</a>
+        </div>
+    </div>
+
+    <main class="pt-20">
+        <!-- Hero Section: Identity & Scale -->
+        <section class="relative min-h-[614px] flex items-center bg-primary overflow-hidden">
+            <div class="absolute inset-0 opacity-20">
+                <div class="w-full h-full bg-cover bg-center" data-alt="A cinematic low-angle architectural shot of a modern industrial complex in Oman" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBpVkPhYJM7Sufa5wecWj0qCWBUng9EgrDloPqqZbEpRuAjxAh8hejQFwEfmji1XHE773WCG-Kt45nVlCs2CfsSzPhw78dbozeeUcRHfuoUhFI8HOPmalZVEFunu3VGLR9dJH71ND44SmyQRgcrx2TO0qcFGdEMpsgHeI3zaMDYPQtLSdCqzgE897DxWu5lGFOg-X97t11Oo8Kl8TAJFYQfE_3yQnksA7dSw2haEi-_zoldhhjZz79h')"></div>
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-r from-primary to-transparent"></div>
+            <div class="relative w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-gap z-10">
+                <div class="max-w-3xl text-on-primary">
+                    <span class="inline-block px-3 py-1 bg-secondary text-on-primary font-label-caps mb-stack-md">ESTABLISHED IN RUWI</span>
+                    <h1 class="font-display text-display text-on-primary mb-stack-md leading-tight">Institutional Trust.<br/>Architectural Precision.</h1>
+                    <p class="font-body-lg text-body-lg text-primary-fixed-dim max-w-2xl">
+                        Ibn Ghala Trading (IGT) stands as a beacon of engineering excellence and industrial reliability in the Sultanate of Oman.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Company History: The Foundation -->
+        <section class="py-section-gap bg-surface technical-grid">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+                    <div class="lg:col-span-5 order-2 lg:order-1">
+                        <div class="relative p-1 bg-outline-variant">
+                            <div class="w-full aspect-[4/5] bg-cover bg-center" data-alt="Technical architectural drawing in Ruwi office" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB7ivh0-FSQgcXdyOsUGKcf7pXe_poqUE57nkb0C7Rt0fFXjWmn22Ln4TnEyeD7Op3CqSiuu0B77-F-we3OGnt3jAm6PrDu9_BjkOV2t8i7h8-01U-bgH11BjGmwPJNg7pajOXujr4uwswzw-vgI05S-ut61IvH0CRCI39qk2KDCg2eQ8YFNNNl9FXUW2ulK6BbdNtZYAxhNIeNW19vllKq5GGCOIsvYUfwRGpBQ3CXn5m9N5z0CM_8')"></div>
+                            <div class="absolute -bottom-6 -right-6 bg-secondary p-stack-lg hidden md:block">
+                                <p class="font-technical-mono text-on-primary text-2xl font-bold">EST. 2024</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-7 order-1 lg:order-2 space-y-stack-md">
+                        <h2 class="font-headline-lg text-headline-lg text-primary">A Legacy of Engineering</h2>
+                        <div class="w-16 h-1 bg-secondary mb-stack-lg"></div>
+                        <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                            Rooted in the commercial heart of Ruwi, Ibn Ghala Trading has evolved from a local trading entity into a comprehensive provider of technical and building services. Our journey is defined by a steadfast commitment to the structural development of the Sultanate.
+                        </p>
+                        <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                            We bridge the gap between traditional reliability and modern industrial excellence, ensuring that every project, from specialized equipment supply to complex contracting, meets international standards of precision.
+                        </p>
+                        <div class="grid grid-cols-2 gap-stack-md pt-stack-md">
+                            <div class="border-l-2 border-outline-variant pl-4">
+                                <p class="font-technical-mono text-primary font-bold">LOCATION</p>
+                                <p class="font-body-md text-on-surface">Ruwi, Muscat</p>
+                            </div>
+                            <div class="border-l-2 border-outline-variant pl-4">
+                                <p class="font-technical-mono text-primary font-bold">REGION</p>
+                                <p class="font-body-md text-on-surface">Sultanate of Oman</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mission & Values: Bento Grid -->
+        <section class="py-section-gap bg-surface-container-low">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+                <div class="text-center mb-section-gap">
+                    <span class="font-label-caps text-secondary tracking-widest uppercase">Our Core Framework</span>
+                    <h2 class="font-headline-lg text-headline-lg text-primary mt-stack-sm">Mission &amp; Values</h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+                    <!-- Mission Card -->
+                    <div class="md:col-span-2 bg-primary p-stack-lg flex flex-col justify-between min-h-[300px]">
+                        <div class="text-on-primary">
+                            <span class="material-symbols-outlined text-secondary-fixed text-4xl mb-stack-md">precision_manufacturing</span>
+                            <h3 class="font-headline-md text-headline-md mb-stack-md text-on-primary">The Mission</h3>
+                            <p class="font-body-lg text-on-primary-container leading-relaxed">
+                                To deliver high-quality technical and building services through rigorous quality control, technological innovation, and a profound understanding of Oman's infrastructural landscape.
+                            </p>
+                        </div>
+                        <div class="pt-stack-md">
+                            <span class="font-technical-mono text-on-primary-fixed-variant text-xs uppercase tracking-[0.2em]">Sultanate of Oman // Technical Services</span>
+                        </div>
+                    </div>
+                    <!-- Value: Quality -->
+                    <div class="bg-surface border border-outline-variant p-stack-lg group hover:border-secondary transition-colors duration-300">
+                        <span class="material-symbols-outlined text-secondary text-3xl mb-stack-md">verified</span>
+                        <h4 class="font-headline-md text-headline-md text-primary mb-stack-sm">Quality</h4>
+                        <p class="font-body-md text-on-surface-variant">Uncompromising standards in every material supplied and service rendered.</p>
+                    </div>
+                    <!-- Value: Integrity -->
+                    <div class="bg-surface border border-outline-variant p-stack-lg group hover:border-secondary transition-colors duration-300">
+                        <span class="material-symbols-outlined text-secondary text-3xl mb-stack-md">gavel</span>
+                        <h4 class="font-headline-md text-headline-md text-primary mb-stack-sm">Integrity</h4>
+                        <p class="font-body-md text-on-surface-variant">Transparent dealings and ethical contracting at every stage of the lifecycle.</p>
+                    </div>
+                    <!-- Value: Technical Excellence -->
+                    <div class="md:col-span-2 bg-white border border-outline-variant p-stack-lg flex items-center gap-gutter group hover:border-secondary transition-colors duration-300">
+                        <div class="hidden sm:block">
+                            <span class="material-symbols-outlined text-secondary text-5xl">engineering</span>
+                        </div>
+                        <div>
+                            <h4 class="font-headline-md text-headline-md text-primary mb-stack-sm">Technical Excellence</h4>
+                            <p class="font-body-md text-on-surface-variant">Leveraging engineering expertise to solve complex industrial challenges with precision and speed.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Leadership: Sripathi Shiva -->
+        <section class="py-section-gap bg-surface overflow-hidden">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+                <div class="flex flex-col md:flex-row items-center gap-section-gap">
+                    <div class="w-full md:w-1/2 relative">
+                        <div class="absolute -top-10 -left-10 w-40 h-40 border border-outline-variant opacity-30 z-0"></div>
+                        <div class="relative z-10 border-4 border-surface shadow-xl">
+                            <div class="w-full aspect-square bg-cover bg-center" data-alt="Corporate portrait of Sripathi Shiva" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC9ouKRixNgjdzhCAIOKtx-spp-dk5ylmN92Ftda5e4o2fdKza8CdC6Fn4X3_JWCOMkdlVLEEFE_UPYuaQ335AiloAZxFF1bcPBieI1dg9ugS01hhbWPbwD2RChgPVsHCxFCpbDHZ2dDJJ9bYjqS_v0xSNRGHLQ7Q9DH2q_lN8TMZCTKvLu8vmrYq34Nml7BgKSBsdTKlI6b1hqZYpcEIPwAvO3xPYovK7ZWIWfhpUzJD12eO6d3nVI')"></div>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <span class="font-label-caps text-secondary uppercase tracking-widest">Leadership</span>
+                        <h2 class="font-headline-lg text-headline-lg text-primary mt-stack-sm mb-stack-md">Sripathi Shiva</h2>
+                        <p class="font-technical-mono text-primary font-bold mb-stack-md uppercase">Managing Director &amp; Contact Person</p>
+                        <p class="font-body-md text-on-surface-variant leading-relaxed mb-stack-lg">
+                            With extensive experience in the Omani trading and contracting sector, Sripathi Shiva leads IGT with a vision for industrial modernization. His focus on client satisfaction and technical accuracy has been the driving force behind our regional success.
+                        </p>
+                        <div class="space-y-stack-sm">
+                            <div class="flex items-center gap-stack-md">
+                                <span class="material-symbols-outlined text-primary">mail</span>
+                                <a class="font-body-md text-on-surface hover:text-secondary transition-colors" href="mailto:sripathi.igt@gmail.com">sripathi.igt@gmail.com</a>
+                            </div>
+                            <div class="flex items-center gap-stack-md">
+                                <span class="material-symbols-outlined text-primary">call</span>
+                                <span class="font-body-md text-on-surface">+968 24831234</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map/Location Module -->
+        <section class="bg-primary-container py-section-gap relative">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
+                <div class="text-on-primary">
+                    <h3 class="font-headline-md text-headline-md mb-stack-md">Find Us in Ruwi</h3>
+                    <p class="font-body-md mb-stack-lg text-on-primary-container">
+                        P.O Box 284 Ruwi, Postal Code 112,<br/>Sultanate of Oman.
+                    </p>
+                    <a href="contact.html">
+                        <button class="bg-secondary text-on-primary px-8 py-3 font-label-caps hover:bg-on-secondary-container transition-all">
+                            GET DIRECTIONS
+                        </button>
+                    </a>
+                </div>
+                <div class="h-80 md:h-96 border border-outline-variant/30">
+                    <div class="w-full h-full bg-cover bg-center grayscale brightness-75 hover:grayscale-0 transition-all duration-700 cursor-crosshair" data-alt="Map of Ruwi business district" data-location="Ruwi, Muscat" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCoDWx_bSFasT_kyhsBM6nOGFizik7xj7s1Hp6WkagsZbVtI22qZggWJjGZZHHK2lNmed3fAWg2Lff4WCtyMQFNSfMdL3wu0_rR5YWKo9E1tnsP_jplFIIjNbADzGaBnouxc6yejhXx7kxcHqTpHH-Y3cMv6VmOGY4F5AV3fLJZJjRSOIVxUf2k-Dz8xONnWFPtnpH8Bw3Nxvk3mfyw46Xv1-6ud1s9rTrY5mnaRSl7VTdiRwh5zWnW')"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="glass-footer text-tertiary-fixed py-section-gap relative z-10">
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-stack-lg">
+            <div class="md:col-span-2">
+                <div class="bg-white/95 p-3 rounded-lg inline-block mb-6 shadow-sm">
+                    <img src="/logobg.JPG" alt="Ibn Ghala Trading" class="h-10 w-auto object-contain" />
+                </div>
+                <p class="font-body-md text-tertiary-fixed-dim max-w-sm mb-stack-lg">
+                    A premier destination for technical solutions and building services in the Sultanate of Oman. Precision-driven, trust-built.
+                </p>
+                <p class="font-body-md text-tertiary-fixed-dim text-sm">
+                    © 2024 Ibn Ghala Trading (IGT). P.O Box 284 Ruwi, Postal Code 112, Sultanate of Oman.
+                </p>
+            </div>
+            <div class="space-y-stack-sm">
+                <p class="font-technical-mono text-primary-fixed-dim font-bold mb-stack-md">COMMUNICATION</p>
+                <a class="block text-tertiary-fixed-dim hover:text-secondary-fixed transition-colors" href="mailto:sripathi.igt@gmail.com">sripathi.igt@gmail.com</a>
+                <span class="block text-tertiary-fixed-dim">+968 24831234</span>
+            </div>
+            <div class="space-y-stack-sm">
+                <p class="font-technical-mono text-primary-fixed-dim font-bold mb-stack-md">LEGAL</p>
+                <a class="block text-tertiary-fixed-dim hover:text-secondary-fixed transition-colors" href="#">Privacy Policy</a>
+                <a class="block text-tertiary-fixed-dim hover:text-secondary-fixed transition-colors" href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "ibn-ghala-trading",
+  "version": "1.0.0",
+  "description": "Ibn Ghala Trading Website",
+  "scripts": {
+    "dev": "vite"
+  },
+  "devDependencies": {
+    "vite": "^5.2.0"
+  }
+}
